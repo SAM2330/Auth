@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- LOGIN SECTION -->
+    <section id="loginSection">
+        <h1>Login</h1>
+
+        <form id="loginForm">
+            <div>
+                <label for="username">Username :</label><br>
+                <input type="text" id="username" required>
+            </div>
+
+            <div>
+                <label for="password">Password :</label><br>
+                <input type="password" id="password" required>
+            </div>
+
+            <button type="submit">Login</button>
+        </form>
+
+        <p id="loginMessage"></p>
+    </section>
+
+    <!-- PROFILE SECTION (hidden later with JS) -->
+    <section id="profileSection">
+        <h1>Profile</h1>
+
+        <img id="profileImage" alt="Profile Image">
+        <p id="profileName"></p>
+        <p id="profileEmail"></p>
+
+        <button id="logoutBtn">Logout</button>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
